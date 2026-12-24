@@ -111,8 +111,8 @@
     "test": "node ./out/test/runTest.js"
   },
   "overrides": {
-    "glob": "^14.0.6",
-    "minimatch": "^11.0.1",
+    "glob": "^14.0.9",
+    "minimatch": "^11.0.22",
     "strip-ansi@^7.0.0": "7.1.2"
   },
   "devDependencies": {
@@ -124,24 +124,24 @@
     "@eslint/js": "^10.0.1",
     "@vscode/test-electron": "^3.1.0",
     "@vscode/vsce": "^4.1.1",
-    "eslint": "^10.15.0",
-    "globals": "^17.14.0",
-    "glob": "^14.0.6",
+    "eslint": "^10.17.0",
+    "globals": "^17.15.1",
+    "glob": "^14.0.9",
     "mocha": "^12.0.3",
     "typescript": "^6.0.3",
-    "typescript-eslint": "^8.73.0"
+    "typescript-eslint": "^8.77.0"
   },
   "dependencies": {
-    "axios": "^1.21.1",
-    "highlight.js": "^11.12.0",
-    "html-entities": "^2.6.0",
-    "js-yaml": "^5.5.0",
-    "liquidjs": "^10.30.1",
+    "axios": "^1.23.0",
+    "highlight.js": "^11.13.0",
+    "html-entities": "^2.6.1",
+    "js-yaml": "^5.6.1",
+    "liquidjs": "^10.31.1",
     "luxon": "^3.7.2",
-    "markdown-it": "^14.3.3",
+    "markdown-it": "^14.4.0",
     "markdown-it-attrs": "^5.0.1",
     "markdown-it-highlightjs": "^4.3.0",
-    "node-html-parser": "^9.0.7",
+    "node-html-parser": "^9.0.23",
     "pretty": "^2.0.0"
   }
 }
