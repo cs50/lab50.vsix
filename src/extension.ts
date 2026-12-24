@@ -194,10 +194,10 @@ export async function activate(context: vscode.ExtensionContext) {
             vscode.Uri.joinPath(context.extension.extensionUri, `${STATIC_FOLDER}/vendor/mathjax/js/tex-chtml.js`));
 
         const highlightjsUri = webViewGlobal.webview.asWebviewUri(
-            vscode.Uri.joinPath(context.extension.extensionUri, `${STATIC_FOLDER}/vendor/highlightjs/js/11.6.0/highlight.min.js`));
+            vscode.Uri.joinPath(context.extension.extensionUri, `${STATIC_FOLDER}/vendor/highlightjs/js/11.13.0/highlight.min.js`));
 
         const highlightStyleUri = webViewGlobal.webview.asWebviewUri(
-            vscode.Uri.joinPath(context.extension.extensionUri, `${STATIC_FOLDER}/vendor/highlightjs/css/11.6.0/styles/github-dark.min.css`));
+            vscode.Uri.joinPath(context.extension.extensionUri, `${STATIC_FOLDER}/vendor/highlightjs/css/11.13.0/styles/github-dark.min.css`));
 
         let htmlString =
         `<!DOCTYPE html>
